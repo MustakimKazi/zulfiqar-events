@@ -6,7 +6,7 @@ import { useState } from 'react';
 const OWNER_PHONE = '9373209203';
 const OWNER_PHONE2 = '9405958551';
 const OWNER_EMAIL = 'mohdmustakimkazi@gmail.com';
-const API_URL = 'http://localhost:3001/api/contact';
+const API_URL = import.meta.env.VITE_API_URL || '/api/contact';
 
 const containerVariants = {
   hidden: {},
