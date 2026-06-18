@@ -88,13 +88,13 @@ const Contact = () => {
           </motion.p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 md:gap-8 lg:gap-12">
           <motion.div
             variants={containerVariants}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="lg:col-span-2 space-y-5"
+            className="md:col-span-1 lg:col-span-2 space-y-5"
           >
             <motion.div variants={itemVariants} className="glass-card-premium rounded-2xl p-6">
               <h4 className="font-bold text-neutral-900 mb-4 text-lg">Get in Touch Instantly</h4>
@@ -170,7 +170,7 @@ const Contact = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="lg:col-span-3 glass-card-premium rounded-3xl p-8 md:p-10"
+            className="md:col-span-1 lg:col-span-3 glass-card-premium rounded-3xl p-6 md:p-8 lg:p-10"
           >
             {status === 'success' ? (
               <div className="flex flex-col items-center justify-center py-16 text-center">

@@ -82,7 +82,7 @@ const Hero = () => {
       <FloatingOrbs />
 
       {/* Content */}
-      <div className="container-luxury relative z-20 py-20 lg:py-0 w-full">
+      <div className="container-luxury relative z-20 py-24 md:py-32 lg:py-0 w-full">
         <div className="max-w-3xl">
           {/* Eyebrow */}
           <motion.div
@@ -155,7 +155,7 @@ const Hero = () => {
       </div>
 
       {/* Bottom Slide Indicators */}
-      <div className="absolute bottom-24 lg:bottom-8 left-1/2 -translate-x-1/2 z-20 flex items-center gap-3">
+      <div className="absolute bottom-28 md:bottom-24 lg:bottom-8 left-1/2 -translate-x-1/2 z-20 flex items-center gap-3">
         {slides.map((slide, i) => (
           <button
             key={i}

@@ -76,7 +76,7 @@ const HaldiConcepts = () => {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="relative h-[600px] rounded-t-full overflow-hidden shadow-2xl border-4 border-gold/20"
+            className="relative h-[400px] md:h-[500px] lg:h-[600px] rounded-t-full overflow-hidden shadow-2xl border-4 border-gold/20"
           >
             <img 
               src="/images/haldi-setup.png" 

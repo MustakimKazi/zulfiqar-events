@@ -37,7 +37,7 @@ const About = () => {
             className="relative"
           >
             <div className="relative z-10 rounded-3xl overflow-hidden shadow-luxury">
-              <img src="/images/about-decor.png" alt="Luxury Event Setup" className="w-full h-[500px] object-cover" />
+              <img src="/images/about-decor.png" alt="Luxury Event Setup" className="w-full h-[300px] sm:h-[400px] lg:h-[500px] object-cover" />
             </div>
             <div className="absolute -top-4 -left-4 w-full h-full rounded-3xl border-2 border-brand/20 z-0" />
 
